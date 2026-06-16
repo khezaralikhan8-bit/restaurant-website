@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — SAVORA Premium Dining</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://unpkg.com/lucide@latest"></script>
+<script>
+tailwind.config={theme:{extend:{colors:{gold:{300:'#e2c475',400:'#d4af37',500:'#c9a044',600:'#b8860b'},dark:{100:'#1e1e1e',200:'#181818',300:'#141414',500:'#0c0c0c'},cream:{100:'#f5f0e8',200:'#e8dcc8',300:'#d4c5a9'},brown:{800:'#2d1f14',900:'#1c1410'}},fontFamily:{display:['Playfair Display','Georgia','serif'],body:['Inter','system-ui','sans-serif']}}}}
+</script>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',system-ui,sans-serif;background:#0a0a0a;color:#f5f0e8;overflow-x:hidden}
+.fd{font-family:'Playfair Display',Georgia,serif}
+::-webkit-scrollbar{width:6px}
+::-webkit-scrollbar-track{background:#111}
+::-webkit-scrollbar-thumb{background:#c9a044;border-radius:3px}
+.gc{background:rgba(20,20,20,.5);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid rgba(201,160,68,.1)}
+.gs{background:rgba(10,10,10,.85);backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px);border:1px solid rgba(201,160,68,.12)}
+.tgg{background:linear-gradient(135deg,#e2c475,#d4af37,#c9a044,#e2c475);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.rv{opacity:0;transform:translateY(30px);transition:opacity .8s cubic-bezier(.16,1,.3,1),transform .8s cubic-bezier(.16,1,.3,1)}
+.rv.a{opacity:1;transform:translateY(0)}
+.nl{position:relative}
+.nl::after{content:'';position:absolute;bottom:-4px;left:50%;width:0;height:2px;background:#d4af37;transition:width .3s ease,left .3s ease}
+.nl:hover::after,.nl.ac::after{width:100%;left:0}
+.mm{transform:translateX(100%);transition:transform .4s cubic-bezier(.16,1,.3,1)}
+.mm.op{transform:translateX(0)}
+.sd{height:1px;background:linear-gradient(90deg,transparent,rgba(212,175,55,.2),transparent)}
+.fi{background:rgba(30,30,30,.6);border:1px solid rgba(201,160,68,.1);color:#f5f0e8;transition:border-color .3s ease,box-shadow .3s ease;width:100%}
+.fi:focus{outline:none;border-color:rgba(201,160,68,.4);box-shadow:0 0 0 3px rgba(201,160,68,.1)}
+.fi::placeholder{color:rgba(212,197,168,.35)}
+.btt{opacity:0;pointer-events:none;transition:all .3s}
+.btt.v{opacity:1;pointer-events:auto}
+.ci{transition:transform .3s ease,border-color .3s ease,box-shadow .3s ease}
+.ci:hover{transform:translateY(-4px);border-color:rgba(212,175,55,.25);box-shadow:0 12px 40px rgba(212,175,55,.08)}
+select option{background:#1e1e1e;color:#f5f0e8}
+@keyframes pg{0%,100%{box-shadow:0 0 0 0 rgba(212,175,55,.4)}70%{box-shadow:0 0 0 12px rgba(212,175,55,0)}}
+.pg{animation:pg 2s infinite}
+@keyframes wp{0%,100%{box-shadow:0 0 0 0 rgba(37,211,102,.4)}70%{box-shadow:0 0 0 12px rgba(37,211,102,0)}}
+.wp{animation:wp 2s infinite}
+</style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="fixed top-0 left-0 right-0 z-50 transition-all duration-500 gs">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex items-center justify-between h-16 sm:h-20">
+      <a href="index1.html" class="flex items-center gap-2 group">
+        <div class="w-9 h-9 sm:w-10 sm:h-10 rounded-lg bg-gradient-to-br from-gold-400 to-gold-600 flex items-center justify-center">
+          <span class="fd text-dark-500 text-lg sm:text-xl font-bold">S</span>
+        </div>
+        <span class="fd text-xl sm:text-2xl font-semibold tracking-wide text-cream-100 group-hover:text-gold-400 transition-colors">SAVORA</span>
+      </a>
+      <div class="hidden lg:flex items-center gap-8">
+        <a href="index1.html" class="nl text-sm font-medium text-cream-200 hover:text-gold-400 transition-colors">Home</a>
+        <a href="menu.html" class="nl text-sm font-medium text-cream-200 hover:text-gold-400 transition-colors">Menu</a>
+        <a href="gallery.html" class="nl text-sm font-medium text-cream-200 hover:text-gold-400 transition-colors">Gallery</a>
+        <a href="contact.html" class="nl text-sm font-medium text-gold-400 ac">Contact</a>
+      </div>
+      <div class="flex items-center gap-3 sm:gap-4">
+        <a href="index1.html#reservation" class="hidden sm:inline-flex items-center gap-2 px-5 sm:px-6 py-2 sm:py-2.5 bg-gradient-to-r from-gold-500 to-gold-600 text-dark-500 text-xs sm:text-sm font-semibold rounded-full hover:from-gold-400 hover:to-gold-500 transition-all shadow-lg shadow-gold-500/20">Book a Table</a>
+        <button id="mt" class="lg:hidden p-2 text-cream-200 hover:text-gold-400 transition-colors">
+          <i data-lucide="menu" class="w-6 h-6"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- MOBILE MENU -->
+<div id="mm" class="mm fixed inset-y-0 right-0 w-80 max-w-[85vw] z-[60] gs">
+  <div class="flex items-center justify-between p-5 border-b border-gold-500/10">
+    <span class="fd text-xl font-semibold text-gold-400">SAVORA</span>
+    <button id="mc" class="p-2 text-cream-200 hover:text-gold-400 transition-colors"><i data-lucide="x" class="w-6 h-6"></i></button>
+  </div>
+  <div class="flex flex-col p-5 gap-1">
+    <a href="index1.html" class="mob-link px-4 py-3 rounded-lg text-cream-200 hover:text-gold-400 hover:bg-gold-500/5 transition-all font-medium">Home</a>
+    <a href="menu.html" class="mob-link px-4 py-3 rounded-lg text-cream-200 hover:text-gold-400 hover:bg-gold-500/5 transition-all font-medium">Menu</a>
+    <a href="gallery.html" class="mob-link px-4 py-3 rounded-lg text-cream-200 hover:text-gold-400 hover:bg-gold-500/5 transition-all font-medium">Gallery</a>
+    <a href="contact.html" class="mob-link px-4 py-3 rounded-lg text-gold-400 bg-gold-500/5 font-medium">Contact</a>
+    <div class="mt-6 pt-6 border-t border-gold-500/10">
+      <a href="index1.html#reservation" class="mob-link flex items-center justify-center gap-2 w-full px-6 py-3 bg-gradient-to-r from-gold-500 to-gold-600 text-dark-500 font-semibold rounded-full">Book a Table</a>
+    </div>
+  </div>
+</div>
+<div id="mo" class="fixed inset-0 bg-black/60 z-[55] opacity-0 pointer-events-none transition-opacity duration-300"></div>
+
+<!-- PAGE HEADER -->
+<section class="relative pt-24 sm:pt-32 pb-12 sm:pb-16 overflow-hidden">
+  <div class="absolute inset-0">
+    <img src="./rs.avif" alt="" class="w-full h-full object-cover">
+    <div class="absolute inset-0 bg-gradient-to-b from-dark-500/90 via-dark-500/85 to-dark-500"></div>
+  </div>
+  <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[300px] sm:w-[500px] h-[300px] sm:h-[500px] bg-gold-500/5 rounded-full blur-3xl"></div>
+  <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+    <span class="rv inline-block text-[0.65rem] sm:text-xs font-semibold tracking-[.2em] uppercase text-gold-400 mb-3 sm:mb-4">Get in Touch</span>
+    <h1 class="rv fd text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-semibold tracking-tight mb-3 sm:mb-4" style="transition-delay:.1s">Contact <span class="tgg italic">Us</span></h1>
+    <p class="rv text-base sm:text-lg text-cream-300/60 max-w-2xl mx-auto px-2" style="transition-delay:.2s">We'd love to hear from you. Reach out for reservations, inquiries, or simply to say hello.</p>
+  </div>
+</section>
+
+<!-- CONTACT INFO + FORM -->
+<section class="relative py-12 sm:py-16 lg:py-24">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid lg:grid-cols-5 gap-8 sm:gap-10 lg:gap-16">
+
+      <!-- LEFT: Contact Info -->
+      <div class="lg:col-span-2 space-y-4 sm:space-y-6">
+        <div class="rv text-center lg:text-left">
+          <h2 class="fd text-2xl sm:text-3xl font-semibold mb-2">Visit <span class="tgg italic">SAVORA</span></h2>
+          <p class="text-cream-300/50 text-sm leading-relaxed mb-6 sm:mb-8 max-w-md mx-auto lg:mx-0">Experience the art of fine dining in an ambiance of refined luxury. We look forward to welcoming you.</p>
+        </div>
+
+        <!-- Address Card -->
+        <div class="rv ci gc rounded-xl sm:rounded-2xl p-4 sm:p-6 flex items-start gap-4 sm:gap-5" style="transition-delay:.1s">
+          <div class="w-10 h-10 sm:w-12 sm:h-12 rounded-lg sm:rounded-xl bg-gold-500/10 flex items-center justify-center flex-shrink-0">
+            <i data-lucide="map-pin" class="w-4 h-4 sm:w-5 sm:h-5 text-gold-400"></i>
+          </div>
+          <div>
+            <h4 class="font-semibold text-cream-100 text-sm sm:text-base mb-1">Our Address</h4>
+            <p class="text-xs sm:text-sm text-cream-300/50 leading-relaxed">128 Gourmet Avenue<br>Midtown District, New York, NY 10019</p>
+          </div>
+        </div>
+
+        <!-- Phone Card -->
+        <div class="rv ci gc rounded-xl sm:rounded-2xl p-4 sm:p-6 flex items-start gap-4 sm:gap-5" style="transition-delay:.2s">
+          <div class="w-10 h-10 sm:w-12 sm:h-12 rounded-lg sm:rounded-xl bg-gold-500/10 flex items-center justify-center flex-shrink-0">
+            <i data-lucide="phone" class="w-4 h-4 sm:w-5 sm:h-5 text-gold-400"></i>
+          </div>
+          <div>
+            <h4 class="font-semibold text-cream-100 text-sm sm:text-base mb-1">Phone</h4>
+            <a href="tel:+15551234567" class="text-xs sm:text-sm text-cream-300/50 hover:text-gold-400 transition-colors">+1 (555) 123-4567</a>
+            <p class="text-[0.6rem] sm:text-xs text-cream-300/30 mt-1">Tap to call directly</p>
+          </div>
+        </div>
+
+        <!-- Email Card -->
+        <div class="rv ci gc rounded-xl sm:rounded-2xl p-4 sm:p-6 flex items-start gap-4 sm:gap-5" style="transition-delay:.3s">
+          <div class="w-10 h-10 sm:w-12 sm:h-12 rounded-lg sm:rounded-xl bg-gold-500/10 flex items-center justify-center flex-shrink-0">
+            <i data-lucide="mail" class="w-4 h-4 sm:w-5 sm:h-5 text-gold-400"></i>
+          </div>
+          <div>
+            <h4 class="font-semibold text-cream-100 text-sm sm:text-base mb-1">Email</h4>
+            <a href="mailto:reservations@savora.com" class="text-xs sm:text-sm text-cream-300/50 hover:text-gold-400 transition-colors">reservations@savora.com</a>
+            <p class="text-[0.6rem] sm:text-xs text-cream-300/30 mt-1">We reply within 2 hours</p>
+          </div>
+        </div>
+
+        <!-- Hours Card -->
+        <div class="rv ci gc rounded-xl sm:rounded-2xl p-4 sm:p-6 flex items-start gap-4 sm:gap-5" style="transition-delay:.4s">
+          <div class="w-10 h-10 sm:w-12 sm:h-12 rounded-lg sm:rounded-xl bg-gold-500/10 flex items-center justify-center flex-shrink-0">
+            <i data-lucide="clock" class="w-4 h-4 sm:w-5 sm:h-5 text-gold-400"></i>
+          </div>
+          <div class="flex-1 min-w-0">
+            <h4 class="font-semibold text-cream-100 text-sm sm:text-base mb-1">Opening Hours</h4>
+            <div class="space-y-1.5 mt-2">
+              <div class="flex justify-between text-xs sm:text-sm gap-2"><span class="text-cream-300/50">Mon – Thu</span><span class="text-cream-100 font-medium text-right">5 PM – 10 PM</span></div>
+              <div class="flex justify-between text-xs sm:text-sm gap-2"><span class="text-cream-300/50">Fri – Sat</span><span class="text-cream-100 font-medium text-right">5 PM – 11 PM</span></div>
+              <div class="flex justify-between text-xs sm:text-sm gap-2"><span class="text-cream-300/50">Sunday</span><span class="text-cream-100 font-medium text-right">4 PM – 10 PM</span></div>
+            </div>
+            <p class="text-[0.6rem] sm:text-xs text-cream-300/30 mt-3">Bar open until midnight on weekends</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- RIGHT: Contact Form -->
+      <div class="lg:col-span-3">
+        <div class="rv gc rounded-xl sm:rounded-2xl p-5 sm:p-8 lg:p-10 relative max-w-2xl mx-auto lg:mx-0" style="transition-delay:.2s">
+          <!-- Corner Decor -->
+          <div class="absolute top-0 left-0 w-6 h-6 sm:w-10 sm:h-10 border-t-2 border-l-2 border-gold-500/20 rounded-tl-xl sm:rounded-tl-2xl"></div>
+          <div class="absolute bottom-0 right-0 w-6 h-6 sm:w-10 sm:h-10 border-b-2 border-r-2 border-gold-500/20 rounded-br-xl sm:rounded-br-2xl"></div>
+
+          <div class="text-center sm:text-left">
+            <h3 class="fd text-xl sm:text-2xl font-semibold mb-2">Send Us a <span class="tgg italic">Message</span></h3>
+            <p class="text-xs sm:text-sm text-cream-300/40 mb-6 sm:mb-8">Fill in the form below and our team will get back to you promptly.</p>
+          </div>
+
+          <form id="contactForm" class="space-y-4 sm:space-y-5">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-5">
+              <div>
+                <label class="block text-[0.65rem] sm:text-xs font-medium text-cream-300/50 mb-1.5 sm:mb-2">Full Name</label>
+                <input type="text" placeholder="John Smith" required class="fi px-3 sm:px-4 py-2.5 sm:py-3.5 rounded-lg sm:rounded-xl text-sm">
+              </div>
+              <div>
+                <label class="block text-[0.65rem] sm:text-xs font-medium text-cream-300/50 mb-1.5 sm:mb-2">Email Address</label>
+                <input type="email" placeholder="john@example.com" required class="fi px-3 sm:px-4 py-2.5 sm:py-3.5 rounded-lg sm:rounded-xl text-sm">
+              </div>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-5">
+              <div>
+                <label class="block text-[0.65rem] sm:text-xs font-medium text-cream-300/50 mb-1.5 sm:mb-2">Phone Number</label>
+                <input type="tel" placeholder="+1 (555) 000-0000" class="fi px-3 sm:px-4 py-2.5 sm:py-3.5 rounded-lg sm:rounded-xl text-sm">
+              </div>
+              <div>
+                <label class="block text-[0.65rem] sm:text-xs font-medium text-cream-300/50 mb-1.5 sm:mb-2">Subject</label>
+                <select required class="fi px-3 sm:px-4 py-2.5 sm:py-3.5 rounded-lg sm:rounded-xl text-sm appearance-none">
+                  <option value="">Select a subject</option>
+                  <option>Reservation Inquiry</option>
+                  <option>Private Events</option>
+                  <option>Catering</option>
+                  <option>General Question</option>
+                  <option>Feedback</option>
+                </select>
+              </div>
+            </div>
+            <div>
+              <label class="block text-[0.65rem] sm:text-xs font-medium text-cream-300/50 mb-1.5 sm:mb-2">Message</label>
+              <textarea rows="5" placeholder="Tell us how we can help..." required class="fi px-3 sm:px-4 py-2.5 sm:py-3.5 rounded-lg sm:rounded-xl text-sm resize-none"></textarea>
+            </div>
+            <button type="submit" class="w-full py-3 sm:py-4 bg-gradient-to-r from-gold-500 to-gold-600 text-dark-500 font-semibold rounded-lg sm:rounded-xl hover:from-gold-400 hover:to-gold-500 transition-all duration-300 shadow-lg shadow-gold-500/20 flex items-center justify-center gap-2 text-sm sm:text-base">
+              <i data-lucide="send" class="w-4 h-4 sm:w-5 sm:h-5"></i>
+              Send Message
+            </button>
+          </form>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- GOOGLE MAP -->
+<section class="relative py-12 sm:py-16 lg:py-24">
+  <div class="absolute top-0 left-0 right-0 sd"></div>
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-8 sm:mb-12 max-w-xl mx-auto">
+      <span class="rv inline-block text-[0.65rem] sm:text-xs font-semibold tracking-[.2em] uppercase text-gold-400 mb-3 sm:mb-4">Find Us</span>
+      <h2 class="rv fd text-2xl sm:text-3xl md:text-4xl font-semibold tracking-tight" style="transition-delay:.1s">Our <span class="tgg italic">Location</span></h2>
+    </div>
+    <div class="rv gc rounded-xl sm:rounded-2xl overflow-hidden shadow-2xl shadow-black/40 border border-gold-500/10" style="transition-delay:.2s">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.1838679846077!2d-73.981880924048!3d40.758001971386!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c258fecf664df5%3A0x33d224a0cd5acc10!2sTimes%20Square!5e0!3m2!1sen!2sus!4v1700000000000!5m2!1sen!2sus"
+        width="100%" height="280" class="sm:!h-[350px] lg:!h-[420px]" style="border:0;filter:invert(90%) hue-rotate(180deg) saturate(.5) brightness(.7);" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+    </div>
+  </div>
+</section>
+
+<!-- CTA SECTION -->
+<section class="relative py-12 sm:py-20">
+  <div class="sd mb-12 sm:mb-20"></div>
+  <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="rv gc rounded-xl sm:rounded-2xl md:rounded-3xl p-6 sm:p-10 md:p-16 border border-gold-500/10 text-center relative overflow-hidden">
+      <!-- Decorative glow -->
+      <div class="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[250px] sm:w-[400px] h-[120px] sm:h-[200px] bg-gold-500/5 rounded-full blur-3xl"></div>
+
+      <span class="relative text-[0.65rem] sm:text-xs font-semibold tracking-[.2em] uppercase text-gold-400 mb-3 sm:mb-4 block">Don't Wait</span>
+      <h2 class="relative fd text-2xl sm:text-3xl lg:text-4xl xl:text-5xl font-semibold tracking-tight mb-3 sm:mb-4">Reserve Your <span class="tgg italic">Table</span></h2>
+      <p class="relative text-base sm:text-lg text-cream-300/50 max-w-xl mx-auto mb-8 sm:mb-10 px-2">Join us for an evening of culinary excellence. Book your table now or reach out directly.</p>
+
+      <div class="relative flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4">
+        <a href="index1.html#reservation" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 sm:px-10 py-3.5 sm:py-4 bg-gradient-to-r from-gold-500 to-gold-600 text-dark-500 text-base sm:text-lg font-semibold rounded-full hover:from-gold-400 hover:to-gold-500 transition-all shadow-lg shadow-gold-500/25 pg">
+          <i data-lucide="calendar-check" class="w-4 h-4 sm:w-5 sm:h-5"></i>
+          Book a Table
+        </a>
+        <a href="https://wa.me/1234567890" target="_blank" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 sm:px-10 py-3.5 sm:py-4 gc text-cream-100 text-base sm:text-lg font-semibold rounded-full hover:border-green-500/30 transition-all">
+          <svg class="w-5 h-5 text-green-400 flex-shrink-0" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          WhatsApp
+        </a>
+        <a href="tel:+15551234567" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 sm:px-10 py-3.5 sm:py-4 gc text-cream-100 text-base sm:text-lg font-semibold rounded-full hover:border-gold-500/30 transition-all">
+          <i data-lucide="phone" class="w-4 h-4 sm:w-5 sm:h-5 text-gold-400"></i>
+          Call Now
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="relative pt-12 sm:pt-16 pb-6 sm:pb-8 border-t border-gold-500/10">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-2 lg:grid-cols-4 gap-8 sm:gap-10 mb-10 sm:mb-12">
+      <div class="col-span-2 lg:col-span-1 text-center lg:text-left">
+        <a href="index1.html" class="inline-flex items-center gap-2 mb-3 sm:mb-4">
+          <div class="w-9 h-9 sm:w-10 sm:h-10 rounded-lg bg-gradient-to-br from-gold-400 to-gold-600 flex items-center justify-center"><span class="fd text-dark-500 text-lg sm:text-xl font-bold">S</span></div>
+          <span class="fd text-xl sm:text-2xl font-semibold text-cream-100">SAVORA</span>
+        </a>
+        <p class="text-xs sm:text-sm text-cream-300/40 leading-relaxed">Where every bite tells a story. Premium dining crafted with passion.</p>
+      </div>
+      <div class="text-center lg:text-left">
+        <h4 class="fd font-semibold text-cream-100 mb-3 sm:mb-4 text-sm sm:text-base">Quick Links</h4>
+        <ul class="space-y-1.5 sm:space-y-2">
+          <li><a href="index1.html" class="text-xs sm:text-sm text-cream-300/40 hover:text-gold-400 transition-colors">Home</a></li>
+          <li><a href="menu.html" class="text-xs sm:text-sm text-cream-300/40 hover:text-gold-400 transition-colors">Menu</a></li>
+          <li><a href="gallery.html" class="text-xs sm:text-sm text-cream-300/40 hover:text-gold-400 transition-colors">Gallery</a></li>
+          <li><a href="contact.html" class="text-xs sm:text-sm text-cream-300/40 hover:text-gold-400 transition-colors">Contact</a></li>
+        </ul>
+      </div>
+      <div class="text-center lg:text-left">
+        <h4 class="fd font-semibold text-cream-100 mb-3 sm:mb-4 text-sm sm:text-base">Contact</h4>
+        <ul class="space-y-1.5 sm:space-y-2">
+          <li class="text-xs sm:text-sm text-cream-300/40">128 Gourmet Ave, New York</li>
+          <li class="text-xs sm:text-sm text-cream-300/40">+1 (555) 123-4567</li>
+          <li class="text-xs sm:text-sm text-cream-300/40">reservations@savora.com</li>
+        </ul>
+      </div>
+      <div class="col-span-2 lg:col-span-1 text-center lg:text-left">
+        <h4 class="fd font-semibold text-cream-100 mb-3 sm:mb-4 text-sm sm:text-base">Hours</h4>
+        <p class="text-xs sm:text-sm text-cream-300/40">Mon–Sun: 5 PM – 11 PM</p>
+        <p class="text-xs sm:text-sm text-cream-300/40 mt-1">Bar: Until Midnight (Fri–Sat)</p>
+      </div>
+    </div>
+    <div class="sd mb-6 sm:mb-8"></div>
+    <p class="text-center text-xs sm:text-sm text-cream-300/30">&copy; 2026 SAVORA. All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- BACK TO TOP -->
+<button id="btt" class="btt fixed bottom-4 sm:bottom-6 right-4 sm:right-6 w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-gradient-to-r from-gold-500 to-gold-600 text-dark-500 flex items-center justify-center shadow-lg shadow-gold-500/20 z-50 hover:from-gold-400 hover:to-gold-500 transition-all"><i data-lucide="arrow-up" class="w-4 h-4 sm:w-5 sm:h-5"></i></button>
+
+<!-- TOAST -->
+<div id="toast" class="fixed bottom-4 sm:bottom-6 left-1/2 -translate-x-1/2 z-[70] gs rounded-xl px-4 sm:px-6 py-3 sm:py-4 flex items-center gap-2 sm:gap-3 shadow-2xl shadow-black/40 max-w-[90vw] sm:max-w-none transform translate-y-24 opacity-0 transition-all duration-500" style="pointer-events:none">
+  <i data-lucide="check-circle" class="w-4 h-4 sm:w-5 sm:h-5 text-green-400 flex-shrink-0"></i>
+  <span id="tmsg" class="text-xs sm:text-sm font-medium text-cream-100"></span>
+</div>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    lucide.createIcons();
+
+    // Mobile menu
+    const mm = document.getElementById('mm'), mo = document.getElementById('mo');
+    function closeMenu() { mm.classList.remove('op'); mo.style.opacity = '0'; mo.style.pointerEvents = 'none'; }
+    document.getElementById('mt').addEventListener('click', function() { mm.classList.add('op'); mo.style.opacity = '1'; mo.style.pointerEvents = 'auto'; });
+    document.getElementById('mc').addEventListener('click', closeMenu);
+    mo.addEventListener('click', closeMenu);
+    document.querySelectorAll('.mob-link').forEach(function(l) { l.addEventListener('click', closeMenu); });
+
+    // Reveal
+    function r() { document.querySelectorAll('.rv').forEach(function(e) { if (e.getBoundingClientRect().top < window.innerHeight - 60) e.classList.add('a'); }); }
+    window.addEventListener('scroll', r); r();
+
+    // Back to top
+    const b = document.getElementById('btt');
+    window.addEventListener('scroll', function() { b.classList.toggle('v', window.scrollY > 500); });
+    b.addEventListener('click', function() { window.scrollTo({ top: 0, behavior: 'smooth' }); });
+
+    // Toast
+    function showToast(m) {
+        var t = document.getElementById('toast');
+        document.getElementById('tmsg').textContent = m;
+        t.style.transform = 'translateY(0) translateX(-50%)';
+        t.style.opacity = '1';
+        t.style.pointerEvents = 'auto';
+        setTimeout(function() {
+            t.style.transform = 'translateY(24px) translateX(-50%)';
+            t.style.opacity = '0';
+            t.style.pointerEvents = 'none';
+        }, 3500);
+    }
+
+    // Form
+    document.getElementById('contactForm').addEventListener('submit', function(e) {
+        e.preventDefault();
+        showToast('Message sent successfully! We\'ll get back to you soon.');
+        this.reset();
+    });
+});     
+</script>
+</body>
+</html>
